@@ -1,0 +1,2063 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/hawaawuu/ontologies/2025/3/untitled-ontology-22/"
+     xml:base="http://www.semanticweb.org/hawaawuu/ontologies/2025/3/untitled-ontology-22/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:www="http://www.ahmed.com#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.ahmed.com"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.ahmed.com#analyzedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#analyzedBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Data"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#HealthcareProvider"/>
+        <rdfs:comment>The data is analyzed by a healthcare provider.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#attachedTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#attachedTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#BodyPart"/>
+        <rdfs:comment>Indicates where on the body the device is worn.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#configuredBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#configuredBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Manufacturer"/>
+        <rdfs:comment>The device is configured by manufacturer.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#connectsWith -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#connectsWith">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Application"/>
+        <rdfs:comment>The device connects with an application.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#detects -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#detects">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Sensor"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#HealthCondition"/>
+        <rdfs:comment>Sensor can detect a particular health condition.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#generates -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#generates">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Alert"/>
+        <rdfs:comment>Device generates an alert based on data.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasSensor -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#hasSensor">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Sensor"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#interpretedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#interpretedBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Data"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#HealthcareProvider"/>
+        <rdfs:comment>Collected data is interpreted by a healthcare provider.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#isCompatibleWith -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#isCompatibleWith">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Application"/>
+        <rdfs:comment>Specifies compatibility with another component.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#isManufacturedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#isManufacturedBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Manufacturer"/>
+        <rdfs:comment>Links device to its manufacturer.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#madeOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#madeOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Material"/>
+        <rdfs:comment>The material used to make a device.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#measures -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#measures">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Sensor"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Data"/>
+        <rdfs:comment>Defines what metric is measured.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#monitors -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#monitors">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Data"/>
+        <rdfs:comment>A device monitors a specific health data.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#notifies -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#notifies">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#User"/>
+        <rdfs:comment>Sends a notification to the user.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#performs -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#performs">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#User"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Activity"/>
+        <rdfs:comment>An activity performed by a user.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#poweredBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#poweredBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Battery"/>
+        <rdfs:comment>Indicates the power source of the device.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#requiresFeature -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#requiresFeature">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Feature"/>
+        <rdfs:comment>Links a device to a feature.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#sendsTo -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#sendsTo">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Application"/>
+        <rdfs:comment>Device sends data to another system such as mobile app.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#stores -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#stores">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Activity"/>
+        <rdfs:comment>Indicates the activity a device records</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#tracks -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#tracks">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Activity"/>
+        <rdfs:comment>The device tracks an activity.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#transmits -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#transmits">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Data"/>
+        <rdfs:comment>Indicates data sent from device.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#usedFor -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#usedFor">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Usage"/>
+        <rdfs:comment>What a device is used for.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#uses -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#uses">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:comment>Links device to the individual using it.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#usesConnectivity -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#usesConnectivity">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#Connectivity"/>
+        <rdfs:comment>Describes the type of connectivity used.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.ahmed.com#wornOn -->
+
+    <owl:ObjectProperty rdf:about="http://www.ahmed.com#wornOn">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.ahmed.com#BodyPart"/>
+        <rdfs:comment>Specifies where on the body the device is worn.</rdfs:comment>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.ahmed.com#hasActivityDuration -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasActivityDuration">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Activity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The duration of an activity.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasActivityType -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasActivityType">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Activity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The type of activity.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasAlert -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasAlert">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Condition triggering the alert.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasApp -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasApp">
+        <rdfs:comment>The app a device connects to.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasBattery -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasBattery">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The type of battery a device has.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasBluetooth -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasBluetooth">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>Whether bluetooth connectivity is enabled.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasBodyPartName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasBodyPartName">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#BodyPart"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Name of the body part.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasData -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasData">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Data"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Data being measured.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasDataFormat -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasDataFormat">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Format of the health data.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasDeviceName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasDeviceName">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Name of the device</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasFeatureName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasFeatureName">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Feature"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Name of a device feature.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasGender -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasGender">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#User"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Gender of the user.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasGlucoseLevel -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasGlucoseLevel">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#User"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+        <rdfs:comment>The user&apos;s glucose level.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasManufacturer -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasManufacturer">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:comment>The company that manufactured a device.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasProvider -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasProvider">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasSerialNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasSerialNumber">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Unique identifier of the device.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasStepCount -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasStepCount">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Activity"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment>Number of steps a user takes.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasTemperature -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasTemperature">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#User"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+        <rdfs:comment>Recorded body temperature.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasUsage -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasUsage">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>What a device is used for.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasUserAge -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasUserAge">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#User"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment>The age of the user.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasUserName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasUserName">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#User"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>Name of the user.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#hasWiFi -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#hasWiFi">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>Indicated Wi-Fi compatibility.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#recordsHeartRate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#recordsHeartRate">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#User"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment>Heart rate value</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.ahmed.com#recordsSpO2 -->
+
+    <owl:DatatypeProperty rdf:about="http://www.ahmed.com#recordsSpO2">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.ahmed.com#User"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+        <rdfs:comment>Blood oxygen saturation level.</rdfs:comment>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.ahmed.com#Accelerometer -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Accelerometer">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Sensor"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Activity -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Activity">
+        <rdfs:comment>A type of physical action detected by a device sensor (e.g., walking, running, sleeping).</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Adult -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Adult">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#User"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Alert -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Alert">
+        <rdfs:comment>A system notification or warning generated when health metrics exceed or fall below defined thresholds.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Apple -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Apple">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Manufacturer"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#AppleHealth -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#AppleHealth">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Application"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Application -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Application">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.ahmed.com#Application"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.ahmed.com#tracks"/>
+                        <owl:someValuesFrom rdf:resource="http://www.ahmed.com#Activity"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>Software installed on a smartphone that syncs with a device to display or analyze data.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Arm -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Arm">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#BodyPart"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Arrhythmia -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Arrhythmia">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#HealthCondition"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Athlete -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Athlete">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#User"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Authentication -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Authentication">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Security"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#BatchTransmission -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#BatchTransmission">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#TransmissionMethod"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Battery -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Battery">
+        <rdfs:comment>The power source that enables the operation of the device.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#BatteryCheck -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#BatteryCheck">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Maintenance"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#BioSensor -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#BioSensor">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Sensor"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#BloodGlucose -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#BloodGlucose">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#BloodOxygenLevel -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#BloodOxygenLevel">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#BloodPressure -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#BloodPressure">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Bluetooth -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Bluetooth">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Connectivity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#BodyPart -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#BodyPart">
+        <rdfs:comment>The area of the body where the device is worn or placed.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#BodyTemperature -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#BodyTemperature">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#CarbonFiber -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#CarbonFiber">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Material"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#CardiacArrest -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#CardiacArrest">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#HealthCondition"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Cardiologist -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Cardiologist">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#HealthcareProvider"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#CategoricalData -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#CategoricalData">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#DataFormat"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Cellular -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Cellular">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Connectivity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#ChronicDiseaseManagement -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#ChronicDiseaseManagement">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Usage"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#CognitiveFunction -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#CognitiveFunction">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Connectivity -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Connectivity">
+        <rdfs:comment>The method by which the device communicates with other systems or applications.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Cycling -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Cycling">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Activity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Data -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Data">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.ahmed.com#Data"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.ahmed.com#generates"/>
+                        <owl:someValuesFrom rdf:resource="http://www.ahmed.com#Alert"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.ahmed.com#Data"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.ahmed.com#interpretedBy"/>
+                        <owl:someValuesFrom rdf:resource="http://www.ahmed.com#HealthcareProvider"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>A measurable health parameter (e.g., heart rate, step count) captured by sensors on the devices.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#DataEncryption -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#DataEncryption">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Security"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#DataFormat -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#DataFormat">
+        <rdfs:comment>The structure or encoding format used to represent and transmit the collected data.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Device -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Device">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.ahmed.com#Device"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.ahmed.com#configuredBy"/>
+                        <owl:someValuesFrom rdf:resource="http://www.ahmed.com#Manufacturer"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.ahmed.com#Device"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.ahmed.com#hasSensor"/>
+                        <owl:someValuesFrom rdf:resource="http://www.ahmed.com#Sensor"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.ahmed.com#Device"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.ahmed.com#poweredBy"/>
+                        <owl:someValuesFrom rdf:resource="http://www.ahmed.com#Battery"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.ahmed.com#Device"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.ahmed.com#requiresFeature"/>
+                        <owl:someValuesFrom rdf:resource="http://www.ahmed.com#Feature"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.ahmed.com#Device"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.ahmed.com#transmits"/>
+                        <owl:someValuesFrom rdf:resource="http://www.ahmed.com#Data"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.ahmed.com#Device"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.ahmed.com#hasBluetooth"/>
+                        <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>A wearable device designed to monitor, collect, and transmit health-related data from the user.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#DeviceReset -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#DeviceReset">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Maintenance"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Dexcom -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Dexcom">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Manufacturer"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Diabetes -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Diabetes">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#HealthCondition"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Elderly -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Elderly">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#User"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Endocrinologist -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Endocrinologist">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#HealthcareProvider"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#EpilepticSeizure -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#EpilepticSeizure">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#HealthCondition"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Feature -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Feature">
+        <rdfs:comment>A specific capability or functionality offered by a device.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Finger -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Finger">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#BodyPart"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Fitbit -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Fitbit">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Manufacturer"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#FitbitApp -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#FitbitApp">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Application"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#FitnessTracker -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#FitnessTracker">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Device"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#FitnessTracking -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#FitnessTracking">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Usage"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#GPS -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#GPS">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Feature"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#GarminConnect -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#GarminConnect">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Application"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#GlucoseMonitor -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#GlucoseMonitor">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Device"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Gyroscope -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Gyroscope">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Sensor"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Haptic -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Haptic">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Alert"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#HealthCondition -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#HealthCondition">
+        <rdfs:comment>A specific medical or health-related state that a wearable device is intended to monitor or manage.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#HealthcareProvider -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#HealthcareProvider">
+        <rdfs:comment>A professional that receives or interprets data generated by a device.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#HeartRate -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#HeartRate">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#HomeMonitoring -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#HomeMonitoring">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Usage"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Hypertension -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Hypertension">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#HealthCondition"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#LithiumIon -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#LithiumIon">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Battery"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#LongLasting -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#LongLasting">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Battery"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Maintenance -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Maintenance">
+        <rdfs:comment>The scheduled or unscheduled procedures performed to ensure the optimal functionality, safety, and longevity of a device.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Manual -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Manual">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#TransmissionMethod"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Manufacturer -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Manufacturer">
+        <rdfs:comment>The company that designs and produces the devices.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Material -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Material">
+        <rdfs:comment>The substance(s) used in the physical construction of the device.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#MovementPattern -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#MovementPattern">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#MuscleElectricityAcivity -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#MuscleElectricityAcivity">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#NFC -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#NFC">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Connectivity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#NonRechargeable -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#NonRechargeable">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Battery"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#NumericData -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#NumericData">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#DataFormat"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#NursePractitioner -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#NursePractitioner">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#HealthcareProvider"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Obesity -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Obesity">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#HealthCondition"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Oura -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Oura">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Manufacturer"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#OxygenSaturation -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#OxygenSaturation">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Pediatric -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Pediatric">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#User"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#PressureSensor -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#PressureSensor">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Sensor"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#PrimaryCareProvider -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#PrimaryCareProvider">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#HealthcareProvider"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#QuickCharge -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#QuickCharge">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Battery"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#RealTime -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#RealTime">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#TransmissionMethod"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Rechargeable -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Rechargeable">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Battery"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#RemoteMonitoring -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#RemoteMonitoring">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Usage"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#RespiratoryRate -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#RespiratoryRate">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Running -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Running">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Activity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Samsung -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Samsung">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Manufacturer"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#SamsungHealth -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#SamsungHealth">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Application"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Security -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Security">
+        <rdfs:comment>The technical safeguards applied to ensure secure data communication and protection.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Sedentary -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Sedentary">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Activity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Sensor -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Sensor">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.ahmed.com#Sensor"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.ahmed.com#attachedTo"/>
+                        <owl:someValuesFrom rdf:resource="http://www.ahmed.com#BodyPart"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.ahmed.com#Sensor"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.ahmed.com#detects"/>
+                        <owl:someValuesFrom rdf:resource="http://www.ahmed.com#Activity"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>A hardware component embedded in a device that detects specific physiological or environmental signals.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Silicone -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Silicone">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Material"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#SleepApnea -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#SleepApnea">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#HealthCondition"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#SleepQuality -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#SleepQuality">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Sleeping -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Sleeping">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Activity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#SmartRing -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#SmartRing">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Device"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Smartwatch -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Smartwatch">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Device"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#SoftwareUpdate -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#SoftwareUpdate">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Maintenance"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Sound -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Sound">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Alert"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#StainlessSteel -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#StainlessSteel">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Material"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#StressLevel -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#StressLevel">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Swimming -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Swimming">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Activity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#TemperatureSensor -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#TemperatureSensor">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Sensor"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#TimeSeriesData -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#TimeSeriesData">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#DataFormat"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Touchscreen -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Touchscreen">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Feature"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#TransmissionMethod -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#TransmissionMethod">
+        <rdfs:comment>The method or technology used by a device to transmit collected health data.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Usage -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Usage">
+        <rdfs:comment>The manner or context in which a device is used by the user, including frequency, duration, and purpose.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#User -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#User">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.ahmed.com#User"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.ahmed.com#monitors"/>
+                        <owl:someValuesFrom rdf:resource="http://www.ahmed.com#Data"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment>The individual who wears and uses the health device.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Vibration -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Vibration">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Alert"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Visual -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Visual">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Alert"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#VoiceAssistant -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#VoiceAssistant">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Feature"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Walking -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Walking">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Activity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#WaterResistant -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#WaterResistant">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Feature"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#WiFi -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#WiFi">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#Connectivity"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.ahmed.com#Wrist -->
+
+    <owl:Class rdf:about="http://www.ahmed.com#Wrist">
+        <rdfs:subClassOf rdf:resource="http://www.ahmed.com#BodyPart"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.ahmed.com#Alert1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Alert1">
+        <rdf:type rdf:resource="http://www.ahmed.com#Alert"/>
+        <www:hasAlert>Haptic</www:hasAlert>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Alert2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Alert2">
+        <rdf:type rdf:resource="http://www.ahmed.com#Alert"/>
+        <www:hasAlert>Vibration</www:hasAlert>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Alert3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Alert3">
+        <rdf:type rdf:resource="http://www.ahmed.com#Alert"/>
+        <www:hasAlert>Sound</www:hasAlert>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Alert4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Alert4">
+        <rdf:type rdf:resource="http://www.ahmed.com#Alert"/>
+        <www:hasAlert>Visual</www:hasAlert>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#App1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#App1">
+        <rdf:type rdf:resource="http://www.ahmed.com#AppleHealth"/>
+        <rdf:type rdf:resource="http://www.ahmed.com#Application"/>
+        <www:hasApp>Apple Health</www:hasApp>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#App2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#App2">
+        <rdf:type rdf:resource="http://www.ahmed.com#Application"/>
+        <rdf:type rdf:resource="http://www.ahmed.com#FitbitApp"/>
+        <www:hasApp>Fitbit App</www:hasApp>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#App3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#App3">
+        <rdf:type rdf:resource="http://www.ahmed.com#Application"/>
+        <rdf:type rdf:resource="http://www.ahmed.com#SamsungHealth"/>
+        <www:hasApp>Samsung Health</www:hasApp>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#App4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#App4">
+        <rdf:type rdf:resource="http://www.ahmed.com#Application"/>
+        <rdf:type rdf:resource="http://www.ahmed.com#GarminConnect"/>
+        <www:hasApp>Garmin Connect</www:hasApp>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Battery1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Battery1">
+        <www:hasBattery></www:hasBattery>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Battery2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Battery2">
+        <www:hasBattery></www:hasBattery>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Battery3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Battery3">
+        <www:hasBattery></www:hasBattery>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Body1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Body1">
+        <rdf:type rdf:resource="http://www.ahmed.com#BodyPart"/>
+        <www:hasBodyPartName>Finger</www:hasBodyPartName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Body2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Body2">
+        <rdf:type rdf:resource="http://www.ahmed.com#BodyPart"/>
+        <www:hasBodyPartName>Wrist</www:hasBodyPartName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Body3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Body3">
+        <rdf:type rdf:resource="http://www.ahmed.com#BodyPart"/>
+        <www:hasBodyPartName>Arm</www:hasBodyPartName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Condition1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Condition1">
+        <www:hasAlert></www:hasAlert>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Condition2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Condition2">
+        <www:hasAlert></www:hasAlert>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Condition3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Condition3">
+        <www:hasAlert></www:hasAlert>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Condition4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Condition4">
+        <www:hasAlert></www:hasAlert>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Condition5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Condition5">
+        <www:hasAlert></www:hasAlert>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Device1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Device1">
+        <rdf:type rdf:resource="http://www.ahmed.com#Device"/>
+        <rdf:type rdf:resource="http://www.ahmed.com#Smartwatch"/>
+        <www:generates rdf:resource="http://www.ahmed.com#Alert1"/>
+        <www:generates rdf:resource="http://www.ahmed.com#Alert3"/>
+        <www:isManufacturedBy rdf:resource="http://www.ahmed.com#Manufacturer1"/>
+        <www:monitors rdf:resource="http://www.ahmed.com#Metric4"/>
+        <www:requiresFeature rdf:resource="http://www.ahmed.com#Feature2"/>
+        <www:requiresFeature rdf:resource="http://www.ahmed.com#Feature4"/>
+        <www:usedFor rdf:resource="http://www.ahmed.com#Usage2"/>
+        <www:wornOn rdf:resource="http://www.ahmed.com#Body2"/>
+        <www:hasDeviceName>AppleWtach</www:hasDeviceName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Device2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Device2">
+        <rdf:type rdf:resource="http://www.ahmed.com#Device"/>
+        <rdf:type rdf:resource="http://www.ahmed.com#SmartRing"/>
+        <www:generates rdf:resource="http://www.ahmed.com#Alert2"/>
+        <www:isManufacturedBy rdf:resource="http://www.ahmed.com#Manufacturer4"/>
+        <www:monitors rdf:resource="http://www.ahmed.com#Metric2"/>
+        <www:wornOn rdf:resource="http://www.ahmed.com#Body1"/>
+        <www:hasDeviceName>OuraRing</www:hasDeviceName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Device3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Device3">
+        <rdf:type rdf:resource="http://www.ahmed.com#Device"/>
+        <rdf:type rdf:resource="http://www.ahmed.com#GlucoseMonitor"/>
+        <www:generates rdf:resource="http://www.ahmed.com#Alert4"/>
+        <www:hasSensor rdf:resource="http://www.ahmed.com#Sensor4"/>
+        <www:isManufacturedBy rdf:resource="http://www.ahmed.com#Manufacturer3"/>
+        <www:requiresFeature rdf:resource="http://www.ahmed.com#Feature3"/>
+        <www:usedFor rdf:resource="http://www.ahmed.com#Usage3"/>
+        <www:wornOn rdf:resource="http://www.ahmed.com#Body3"/>
+        <www:hasDeviceName>Dexcom</www:hasDeviceName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Device4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Device4">
+        <rdf:type rdf:resource="http://www.ahmed.com#Device"/>
+        <rdf:type rdf:resource="http://www.ahmed.com#Smartwatch"/>
+        <www:isManufacturedBy rdf:resource="http://www.ahmed.com#Manufacturer2"/>
+        <www:monitors rdf:resource="http://www.ahmed.com#Metric3"/>
+        <www:usedFor rdf:resource="http://www.ahmed.com#Usage2"/>
+        <www:wornOn rdf:resource="http://www.ahmed.com#Body2"/>
+        <www:hasDeviceName>Samsung Galaxy Watch 7</www:hasDeviceName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Device5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Device5">
+        <rdf:type rdf:resource="http://www.ahmed.com#Device"/>
+        <rdf:type rdf:resource="http://www.ahmed.com#FitnessTracker"/>
+        <www:generates rdf:resource="http://www.ahmed.com#Alert3"/>
+        <www:hasSensor rdf:resource="http://www.ahmed.com#Sensor1"/>
+        <www:isManufacturedBy rdf:resource="http://www.ahmed.com#Manufacturer5"/>
+        <www:usedFor rdf:resource="http://www.ahmed.com#Usage2"/>
+        <www:hasDeviceName>Fitbit Charge 6</www:hasDeviceName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Feature1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Feature1">
+        <www:hasFeatureName>GPS</www:hasFeatureName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Feature2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Feature2">
+        <www:hasFeatureName>Touch screen</www:hasFeatureName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Feature3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Feature3">
+        <www:hasFeatureName>Voice assistant</www:hasFeatureName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Feature4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Feature4">
+        <www:hasFeatureName>Water resistant</www:hasFeatureName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Manufacturer1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Manufacturer1">
+        <rdf:type rdf:resource="http://www.ahmed.com#Manufacturer"/>
+        <www:hasManufacturer>Apple</www:hasManufacturer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Manufacturer2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Manufacturer2">
+        <rdf:type rdf:resource="http://www.ahmed.com#Manufacturer"/>
+        <www:hasManufacturer>Samsung</www:hasManufacturer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Manufacturer3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Manufacturer3">
+        <rdf:type rdf:resource="http://www.ahmed.com#Manufacturer"/>
+        <www:hasManufacturer>Dexcom</www:hasManufacturer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Manufacturer4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Manufacturer4">
+        <rdf:type rdf:resource="http://www.ahmed.com#Manufacturer"/>
+        <www:hasManufacturer>Oura</www:hasManufacturer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Manufacturer5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Manufacturer5">
+        <rdf:type rdf:resource="http://www.ahmed.com#Manufacturer"/>
+        <www:hasManufacturer>Fitbit</www:hasManufacturer>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Metric1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Metric1">
+        <rdf:type rdf:resource="http://www.ahmed.com#Data"/>
+        <www:hasData>Blood Glucose</www:hasData>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Metric2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Metric2">
+        <rdf:type rdf:resource="http://www.ahmed.com#Data"/>
+        <www:hasData>Sleep quality</www:hasData>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Metric3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Metric3">
+        <rdf:type rdf:resource="http://www.ahmed.com#Data"/>
+        <www:hasData>Heart rate</www:hasData>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Metric4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Metric4">
+        <rdf:type rdf:resource="http://www.ahmed.com#Data"/>
+        <www:hasData>Movement Pattern</www:hasData>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Metric5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Metric5">
+        <rdf:type rdf:resource="http://www.ahmed.com#Data"/>
+        <www:hasData>Oxygen saturation</www:hasData>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Sensor1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Sensor1">
+        <rdf:type rdf:resource="http://www.ahmed.com#Sensor"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Sensor2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Sensor2">
+        <rdf:type rdf:resource="http://www.ahmed.com#Sensor"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Sensor3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Sensor3">
+        <rdf:type rdf:resource="http://www.ahmed.com#Sensor"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Sensor4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Sensor4">
+        <rdf:type rdf:resource="http://www.ahmed.com#Sensor"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Usage1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Usage1">
+        <www:hasUsage>Home monitoring</www:hasUsage>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Usage2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Usage2">
+        <www:hasUsage>Fitness tracking</www:hasUsage>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#Usage3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#Usage3">
+        <www:hasUsage>Chronic disease management</www:hasUsage>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#User1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#User1">
+        <rdf:type rdf:resource="http://www.ahmed.com#Adult"/>
+        <rdf:type rdf:resource="http://www.ahmed.com#User"/>
+        <www:uses rdf:resource="http://www.ahmed.com#Device1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#User2 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#User2">
+        <rdf:type rdf:resource="http://www.ahmed.com#Adult"/>
+        <rdf:type rdf:resource="http://www.ahmed.com#User"/>
+        <www:uses rdf:resource="http://www.ahmed.com#Device2"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#User3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#User3">
+        <rdf:type rdf:resource="http://www.ahmed.com#Elderly"/>
+        <rdf:type rdf:resource="http://www.ahmed.com#User"/>
+        <www:uses rdf:resource="http://www.ahmed.com#Device3"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#User4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#User4">
+        <rdf:type rdf:resource="http://www.ahmed.com#Adult"/>
+        <rdf:type rdf:resource="http://www.ahmed.com#User"/>
+        <www:uses rdf:resource="http://www.ahmed.com#Device4"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.ahmed.com#User5 -->
+
+    <owl:NamedIndividual rdf:about="http://www.ahmed.com#User5">
+        <rdf:type rdf:resource="http://www.ahmed.com#Adult"/>
+        <rdf:type rdf:resource="http://www.ahmed.com#User"/>
+        <www:uses rdf:resource="http://www.ahmed.com#Device5"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

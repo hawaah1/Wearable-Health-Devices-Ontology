@@ -1,0 +1,1293 @@
+Prefix(:=<http://www.semanticweb.org/hawaawuu/ontologies/2025/3/untitled-ontology-22/>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(www:=<http://www.ahmed.com#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
+
+
+Ontology(<http://www.ahmed.com>
+
+Declaration(Class(www:Accelerometer))
+Declaration(Class(www:Activity))
+Declaration(Class(www:Adult))
+Declaration(Class(www:Alert))
+Declaration(Class(www:Apple))
+Declaration(Class(www:AppleHealth))
+Declaration(Class(www:Application))
+Declaration(Class(www:Arm))
+Declaration(Class(www:Arrhythmia))
+Declaration(Class(www:Athlete))
+Declaration(Class(www:Authentication))
+Declaration(Class(www:BatchTransmission))
+Declaration(Class(www:Battery))
+Declaration(Class(www:BatteryCheck))
+Declaration(Class(www:BioSensor))
+Declaration(Class(www:BloodGlucose))
+Declaration(Class(www:BloodOxygenLevel))
+Declaration(Class(www:BloodPressure))
+Declaration(Class(www:Bluetooth))
+Declaration(Class(www:BodyPart))
+Declaration(Class(www:BodyTemperature))
+Declaration(Class(www:CarbonFiber))
+Declaration(Class(www:CardiacArrest))
+Declaration(Class(www:Cardiologist))
+Declaration(Class(www:CategoricalData))
+Declaration(Class(www:Cellular))
+Declaration(Class(www:ChronicDiseaseManagement))
+Declaration(Class(www:CognitiveFunction))
+Declaration(Class(www:Connectivity))
+Declaration(Class(www:Cycling))
+Declaration(Class(www:Data))
+Declaration(Class(www:DataEncryption))
+Declaration(Class(www:DataFormat))
+Declaration(Class(www:Device))
+Declaration(Class(www:DeviceReset))
+Declaration(Class(www:Dexcom))
+Declaration(Class(www:Diabetes))
+Declaration(Class(www:Elderly))
+Declaration(Class(www:Endocrinologist))
+Declaration(Class(www:EpilepticSeizure))
+Declaration(Class(www:Feature))
+Declaration(Class(www:Finger))
+Declaration(Class(www:Fitbit))
+Declaration(Class(www:FitbitApp))
+Declaration(Class(www:FitnessTracker))
+Declaration(Class(www:FitnessTracking))
+Declaration(Class(www:GPS))
+Declaration(Class(www:GarminConnect))
+Declaration(Class(www:GlucoseMonitor))
+Declaration(Class(www:Gyroscope))
+Declaration(Class(www:Haptic))
+Declaration(Class(www:HealthCondition))
+Declaration(Class(www:HealthcareProvider))
+Declaration(Class(www:HeartRate))
+Declaration(Class(www:HomeMonitoring))
+Declaration(Class(www:Hypertension))
+Declaration(Class(www:LithiumIon))
+Declaration(Class(www:LongLasting))
+Declaration(Class(www:Maintenance))
+Declaration(Class(www:Manual))
+Declaration(Class(www:Manufacturer))
+Declaration(Class(www:Material))
+Declaration(Class(www:MovementPattern))
+Declaration(Class(www:MuscleElectricityAcivity))
+Declaration(Class(www:NFC))
+Declaration(Class(www:NonRechargeable))
+Declaration(Class(www:NumericData))
+Declaration(Class(www:NursePractitioner))
+Declaration(Class(www:Obesity))
+Declaration(Class(www:Oura))
+Declaration(Class(www:OxygenSaturation))
+Declaration(Class(www:Pediatric))
+Declaration(Class(www:PressureSensor))
+Declaration(Class(www:PrimaryCareProvider))
+Declaration(Class(www:QuickCharge))
+Declaration(Class(www:RealTime))
+Declaration(Class(www:Rechargeable))
+Declaration(Class(www:RemoteMonitoring))
+Declaration(Class(www:RespiratoryRate))
+Declaration(Class(www:Running))
+Declaration(Class(www:Samsung))
+Declaration(Class(www:SamsungHealth))
+Declaration(Class(www:Security))
+Declaration(Class(www:Sedentary))
+Declaration(Class(www:Sensor))
+Declaration(Class(www:Silicone))
+Declaration(Class(www:SleepApnea))
+Declaration(Class(www:SleepQuality))
+Declaration(Class(www:Sleeping))
+Declaration(Class(www:SmartRing))
+Declaration(Class(www:Smartwatch))
+Declaration(Class(www:SoftwareUpdate))
+Declaration(Class(www:Sound))
+Declaration(Class(www:StainlessSteel))
+Declaration(Class(www:StressLevel))
+Declaration(Class(www:Swimming))
+Declaration(Class(www:TemperatureSensor))
+Declaration(Class(www:TimeSeriesData))
+Declaration(Class(www:Touchscreen))
+Declaration(Class(www:TransmissionMethod))
+Declaration(Class(www:Usage))
+Declaration(Class(www:User))
+Declaration(Class(www:Vibration))
+Declaration(Class(www:Visual))
+Declaration(Class(www:VoiceAssistant))
+Declaration(Class(www:Walking))
+Declaration(Class(www:WaterResistant))
+Declaration(Class(www:WiFi))
+Declaration(Class(www:Wrist))
+Declaration(ObjectProperty(www:analyzedBy))
+Declaration(ObjectProperty(www:attachedTo))
+Declaration(ObjectProperty(www:configuredBy))
+Declaration(ObjectProperty(www:connectsWith))
+Declaration(ObjectProperty(www:detects))
+Declaration(ObjectProperty(www:generates))
+Declaration(ObjectProperty(www:hasSensor))
+Declaration(ObjectProperty(www:interpretedBy))
+Declaration(ObjectProperty(www:isCompatibleWith))
+Declaration(ObjectProperty(www:isManufacturedBy))
+Declaration(ObjectProperty(www:madeOf))
+Declaration(ObjectProperty(www:measures))
+Declaration(ObjectProperty(www:monitors))
+Declaration(ObjectProperty(www:notifies))
+Declaration(ObjectProperty(www:performs))
+Declaration(ObjectProperty(www:poweredBy))
+Declaration(ObjectProperty(www:requiresFeature))
+Declaration(ObjectProperty(www:sendsTo))
+Declaration(ObjectProperty(www:stores))
+Declaration(ObjectProperty(www:tracks))
+Declaration(ObjectProperty(www:transmits))
+Declaration(ObjectProperty(www:usedFor))
+Declaration(ObjectProperty(www:uses))
+Declaration(ObjectProperty(www:usesConnectivity))
+Declaration(ObjectProperty(www:wornOn))
+Declaration(DataProperty(www:hasActivityDuration))
+Declaration(DataProperty(www:hasActivityType))
+Declaration(DataProperty(www:hasAlert))
+Declaration(DataProperty(www:hasApp))
+Declaration(DataProperty(www:hasBattery))
+Declaration(DataProperty(www:hasBluetooth))
+Declaration(DataProperty(www:hasBodyPartName))
+Declaration(DataProperty(www:hasData))
+Declaration(DataProperty(www:hasDataFormat))
+Declaration(DataProperty(www:hasDeviceName))
+Declaration(DataProperty(www:hasFeatureName))
+Declaration(DataProperty(www:hasGender))
+Declaration(DataProperty(www:hasGlucoseLevel))
+Declaration(DataProperty(www:hasManufacturer))
+Declaration(DataProperty(www:hasProvider))
+Declaration(DataProperty(www:hasSerialNumber))
+Declaration(DataProperty(www:hasStepCount))
+Declaration(DataProperty(www:hasTemperature))
+Declaration(DataProperty(www:hasUsage))
+Declaration(DataProperty(www:hasUserAge))
+Declaration(DataProperty(www:hasUserName))
+Declaration(DataProperty(www:hasWiFi))
+Declaration(DataProperty(www:recordsHeartRate))
+Declaration(DataProperty(www:recordsSpO2))
+Declaration(NamedIndividual(www:Alert1))
+Declaration(NamedIndividual(www:Alert2))
+Declaration(NamedIndividual(www:Alert3))
+Declaration(NamedIndividual(www:Alert4))
+Declaration(NamedIndividual(www:App1))
+Declaration(NamedIndividual(www:App2))
+Declaration(NamedIndividual(www:App3))
+Declaration(NamedIndividual(www:App4))
+Declaration(NamedIndividual(www:Battery1))
+Declaration(NamedIndividual(www:Battery2))
+Declaration(NamedIndividual(www:Battery3))
+Declaration(NamedIndividual(www:Body1))
+Declaration(NamedIndividual(www:Body2))
+Declaration(NamedIndividual(www:Body3))
+Declaration(NamedIndividual(www:Condition1))
+Declaration(NamedIndividual(www:Condition2))
+Declaration(NamedIndividual(www:Condition3))
+Declaration(NamedIndividual(www:Condition4))
+Declaration(NamedIndividual(www:Condition5))
+Declaration(NamedIndividual(www:Device1))
+Declaration(NamedIndividual(www:Device2))
+Declaration(NamedIndividual(www:Device3))
+Declaration(NamedIndividual(www:Device4))
+Declaration(NamedIndividual(www:Device5))
+Declaration(NamedIndividual(www:Feature1))
+Declaration(NamedIndividual(www:Feature2))
+Declaration(NamedIndividual(www:Feature3))
+Declaration(NamedIndividual(www:Feature4))
+Declaration(NamedIndividual(www:Manufacturer1))
+Declaration(NamedIndividual(www:Manufacturer2))
+Declaration(NamedIndividual(www:Manufacturer3))
+Declaration(NamedIndividual(www:Manufacturer4))
+Declaration(NamedIndividual(www:Manufacturer5))
+Declaration(NamedIndividual(www:Metric1))
+Declaration(NamedIndividual(www:Metric2))
+Declaration(NamedIndividual(www:Metric3))
+Declaration(NamedIndividual(www:Metric4))
+Declaration(NamedIndividual(www:Metric5))
+Declaration(NamedIndividual(www:Sensor1))
+Declaration(NamedIndividual(www:Sensor2))
+Declaration(NamedIndividual(www:Sensor3))
+Declaration(NamedIndividual(www:Sensor4))
+Declaration(NamedIndividual(www:Usage1))
+Declaration(NamedIndividual(www:Usage2))
+Declaration(NamedIndividual(www:Usage3))
+Declaration(NamedIndividual(www:User1))
+Declaration(NamedIndividual(www:User2))
+Declaration(NamedIndividual(www:User3))
+Declaration(NamedIndividual(www:User4))
+Declaration(NamedIndividual(www:User5))
+
+############################
+#   Object Properties
+############################
+
+# Object Property: www:analyzedBy (www:analyzedBy)
+
+AnnotationAssertion(rdfs:comment www:analyzedBy "The data is analyzed by a healthcare provider.")
+SubObjectPropertyOf(www:analyzedBy owl:topObjectProperty)
+ObjectPropertyDomain(www:analyzedBy www:Data)
+ObjectPropertyRange(www:analyzedBy www:HealthcareProvider)
+
+# Object Property: www:attachedTo (www:attachedTo)
+
+AnnotationAssertion(rdfs:comment www:attachedTo "Indicates where on the body the device is worn.")
+SubObjectPropertyOf(www:attachedTo owl:topObjectProperty)
+ObjectPropertyDomain(www:attachedTo www:Device)
+ObjectPropertyRange(www:attachedTo www:BodyPart)
+
+# Object Property: www:configuredBy (www:configuredBy)
+
+AnnotationAssertion(rdfs:comment www:configuredBy "The device is configured by manufacturer.")
+SubObjectPropertyOf(www:configuredBy owl:topObjectProperty)
+ObjectPropertyDomain(www:configuredBy www:Device)
+ObjectPropertyRange(www:configuredBy www:Manufacturer)
+
+# Object Property: www:connectsWith (www:connectsWith)
+
+AnnotationAssertion(rdfs:comment www:connectsWith "The device connects with an application.")
+SubObjectPropertyOf(www:connectsWith owl:topObjectProperty)
+ObjectPropertyDomain(www:connectsWith www:Device)
+ObjectPropertyRange(www:connectsWith www:Application)
+
+# Object Property: www:detects (www:detects)
+
+AnnotationAssertion(rdfs:comment www:detects "Sensor can detect a particular health condition.")
+SubObjectPropertyOf(www:detects owl:topObjectProperty)
+ObjectPropertyDomain(www:detects www:Sensor)
+ObjectPropertyRange(www:detects www:HealthCondition)
+
+# Object Property: www:generates (www:generates)
+
+AnnotationAssertion(rdfs:comment www:generates "Device generates an alert based on data.")
+SubObjectPropertyOf(www:generates owl:topObjectProperty)
+ObjectPropertyDomain(www:generates www:Device)
+ObjectPropertyRange(www:generates www:Alert)
+
+# Object Property: www:hasSensor (www:hasSensor)
+
+SubObjectPropertyOf(www:hasSensor owl:topObjectProperty)
+ObjectPropertyDomain(www:hasSensor www:Device)
+ObjectPropertyRange(www:hasSensor www:Sensor)
+
+# Object Property: www:interpretedBy (www:interpretedBy)
+
+AnnotationAssertion(rdfs:comment www:interpretedBy "Collected data is interpreted by a healthcare provider.")
+SubObjectPropertyOf(www:interpretedBy owl:topObjectProperty)
+ObjectPropertyDomain(www:interpretedBy www:Data)
+ObjectPropertyRange(www:interpretedBy www:HealthcareProvider)
+
+# Object Property: www:isCompatibleWith (www:isCompatibleWith)
+
+AnnotationAssertion(rdfs:comment www:isCompatibleWith "Specifies compatibility with another component.")
+SubObjectPropertyOf(www:isCompatibleWith owl:topObjectProperty)
+ObjectPropertyDomain(www:isCompatibleWith www:Device)
+ObjectPropertyRange(www:isCompatibleWith www:Application)
+
+# Object Property: www:isManufacturedBy (www:isManufacturedBy)
+
+AnnotationAssertion(rdfs:comment www:isManufacturedBy "Links device to its manufacturer.")
+SubObjectPropertyOf(www:isManufacturedBy owl:topObjectProperty)
+ObjectPropertyDomain(www:isManufacturedBy www:Device)
+ObjectPropertyRange(www:isManufacturedBy www:Manufacturer)
+
+# Object Property: www:madeOf (www:madeOf)
+
+AnnotationAssertion(rdfs:comment www:madeOf "The material used to make a device.")
+SubObjectPropertyOf(www:madeOf owl:topObjectProperty)
+ObjectPropertyDomain(www:madeOf www:Device)
+ObjectPropertyRange(www:madeOf www:Material)
+
+# Object Property: www:measures (www:measures)
+
+AnnotationAssertion(rdfs:comment www:measures "Defines what metric is measured.")
+SubObjectPropertyOf(www:measures owl:topObjectProperty)
+ObjectPropertyDomain(www:measures www:Sensor)
+ObjectPropertyRange(www:measures www:Data)
+
+# Object Property: www:monitors (www:monitors)
+
+AnnotationAssertion(rdfs:comment www:monitors "A device monitors a specific health data.")
+SubObjectPropertyOf(www:monitors owl:topObjectProperty)
+ObjectPropertyDomain(www:monitors www:Device)
+ObjectPropertyRange(www:monitors www:Data)
+
+# Object Property: www:notifies (www:notifies)
+
+AnnotationAssertion(rdfs:comment www:notifies "Sends a notification to the user.")
+SubObjectPropertyOf(www:notifies owl:topObjectProperty)
+ObjectPropertyDomain(www:notifies www:Device)
+ObjectPropertyRange(www:notifies www:User)
+
+# Object Property: www:performs (www:performs)
+
+AnnotationAssertion(rdfs:comment www:performs "An activity performed by a user.")
+SubObjectPropertyOf(www:performs owl:topObjectProperty)
+ObjectPropertyDomain(www:performs www:User)
+ObjectPropertyRange(www:performs www:Activity)
+
+# Object Property: www:poweredBy (www:poweredBy)
+
+AnnotationAssertion(rdfs:comment www:poweredBy "Indicates the power source of the device.")
+SubObjectPropertyOf(www:poweredBy owl:topObjectProperty)
+ObjectPropertyDomain(www:poweredBy www:Device)
+ObjectPropertyRange(www:poweredBy www:Battery)
+
+# Object Property: www:requiresFeature (www:requiresFeature)
+
+AnnotationAssertion(rdfs:comment www:requiresFeature "Links a device to a feature.")
+SubObjectPropertyOf(www:requiresFeature owl:topObjectProperty)
+ObjectPropertyDomain(www:requiresFeature www:Device)
+ObjectPropertyRange(www:requiresFeature www:Feature)
+
+# Object Property: www:sendsTo (www:sendsTo)
+
+AnnotationAssertion(rdfs:comment www:sendsTo "Device sends data to another system such as mobile app.")
+SubObjectPropertyOf(www:sendsTo owl:topObjectProperty)
+ObjectPropertyDomain(www:sendsTo www:Device)
+ObjectPropertyRange(www:sendsTo www:Application)
+
+# Object Property: www:stores (www:stores)
+
+AnnotationAssertion(rdfs:comment www:stores "Indicates the activity a device records")
+SubObjectPropertyOf(www:stores owl:topObjectProperty)
+ObjectPropertyDomain(www:stores www:Device)
+ObjectPropertyRange(www:stores www:Activity)
+
+# Object Property: www:tracks (www:tracks)
+
+AnnotationAssertion(rdfs:comment www:tracks "The device tracks an activity.")
+SubObjectPropertyOf(www:tracks owl:topObjectProperty)
+ObjectPropertyDomain(www:tracks www:Device)
+ObjectPropertyRange(www:tracks www:Activity)
+
+# Object Property: www:transmits (www:transmits)
+
+AnnotationAssertion(rdfs:comment www:transmits "Indicates data sent from device.")
+SubObjectPropertyOf(www:transmits owl:topObjectProperty)
+ObjectPropertyDomain(www:transmits www:Device)
+ObjectPropertyRange(www:transmits www:Data)
+
+# Object Property: www:usedFor (www:usedFor)
+
+AnnotationAssertion(rdfs:comment www:usedFor "What a device is used for.")
+SubObjectPropertyOf(www:usedFor owl:topObjectProperty)
+ObjectPropertyDomain(www:usedFor www:Device)
+ObjectPropertyRange(www:usedFor www:Usage)
+
+# Object Property: www:uses (www:uses)
+
+AnnotationAssertion(rdfs:comment www:uses "Links device to the individual using it.")
+SubObjectPropertyOf(www:uses owl:topObjectProperty)
+
+# Object Property: www:usesConnectivity (www:usesConnectivity)
+
+AnnotationAssertion(rdfs:comment www:usesConnectivity "Describes the type of connectivity used.")
+SubObjectPropertyOf(www:usesConnectivity owl:topObjectProperty)
+ObjectPropertyDomain(www:usesConnectivity www:Device)
+ObjectPropertyRange(www:usesConnectivity www:Connectivity)
+
+# Object Property: www:wornOn (www:wornOn)
+
+AnnotationAssertion(rdfs:comment www:wornOn "Specifies where on the body the device is worn.")
+SubObjectPropertyOf(www:wornOn owl:topObjectProperty)
+ObjectPropertyDomain(www:wornOn www:Device)
+ObjectPropertyRange(www:wornOn www:BodyPart)
+
+
+############################
+#   Data Properties
+############################
+
+# Data Property: www:hasActivityDuration (www:hasActivityDuration)
+
+AnnotationAssertion(rdfs:comment www:hasActivityDuration "The duration of an activity.")
+SubDataPropertyOf(www:hasActivityDuration owl:topDataProperty)
+DataPropertyDomain(www:hasActivityDuration www:Activity)
+DataPropertyRange(www:hasActivityDuration xsd:string)
+
+# Data Property: www:hasActivityType (www:hasActivityType)
+
+AnnotationAssertion(rdfs:comment www:hasActivityType "The type of activity.")
+SubDataPropertyOf(www:hasActivityType owl:topDataProperty)
+DataPropertyDomain(www:hasActivityType www:Activity)
+DataPropertyRange(www:hasActivityType xsd:string)
+
+# Data Property: www:hasAlert (www:hasAlert)
+
+AnnotationAssertion(rdfs:comment www:hasAlert "Condition triggering the alert.")
+SubDataPropertyOf(www:hasAlert owl:topDataProperty)
+DataPropertyDomain(www:hasAlert www:Device)
+DataPropertyRange(www:hasAlert xsd:string)
+
+# Data Property: www:hasApp (www:hasApp)
+
+AnnotationAssertion(rdfs:comment www:hasApp "The app a device connects to.")
+
+# Data Property: www:hasBattery (www:hasBattery)
+
+AnnotationAssertion(rdfs:comment www:hasBattery "The type of battery a device has.")
+SubDataPropertyOf(www:hasBattery owl:topDataProperty)
+DataPropertyDomain(www:hasBattery www:Device)
+DataPropertyRange(www:hasBattery xsd:string)
+
+# Data Property: www:hasBluetooth (www:hasBluetooth)
+
+AnnotationAssertion(rdfs:comment www:hasBluetooth "Whether bluetooth connectivity is enabled.")
+SubDataPropertyOf(www:hasBluetooth owl:topDataProperty)
+DataPropertyDomain(www:hasBluetooth www:Device)
+DataPropertyRange(www:hasBluetooth xsd:boolean)
+
+# Data Property: www:hasBodyPartName (www:hasBodyPartName)
+
+AnnotationAssertion(rdfs:comment www:hasBodyPartName "Name of the body part.")
+SubDataPropertyOf(www:hasBodyPartName owl:topDataProperty)
+DataPropertyDomain(www:hasBodyPartName www:BodyPart)
+DataPropertyRange(www:hasBodyPartName xsd:string)
+
+# Data Property: www:hasData (www:hasData)
+
+AnnotationAssertion(rdfs:comment www:hasData "Data being measured.")
+SubDataPropertyOf(www:hasData owl:topDataProperty)
+DataPropertyDomain(www:hasData www:Data)
+DataPropertyRange(www:hasData xsd:string)
+
+# Data Property: www:hasDataFormat (www:hasDataFormat)
+
+AnnotationAssertion(rdfs:comment www:hasDataFormat "Format of the health data.")
+SubDataPropertyOf(www:hasDataFormat owl:topDataProperty)
+DataPropertyDomain(www:hasDataFormat www:Device)
+DataPropertyRange(www:hasDataFormat xsd:string)
+
+# Data Property: www:hasDeviceName (www:hasDeviceName)
+
+AnnotationAssertion(rdfs:comment www:hasDeviceName "Name of the device")
+SubDataPropertyOf(www:hasDeviceName owl:topDataProperty)
+DataPropertyDomain(www:hasDeviceName www:Device)
+DataPropertyRange(www:hasDeviceName xsd:string)
+
+# Data Property: www:hasFeatureName (www:hasFeatureName)
+
+AnnotationAssertion(rdfs:comment www:hasFeatureName "Name of a device feature.")
+SubDataPropertyOf(www:hasFeatureName owl:topDataProperty)
+DataPropertyDomain(www:hasFeatureName www:Feature)
+DataPropertyRange(www:hasFeatureName xsd:string)
+
+# Data Property: www:hasGender (www:hasGender)
+
+AnnotationAssertion(rdfs:comment www:hasGender "Gender of the user.")
+SubDataPropertyOf(www:hasGender owl:topDataProperty)
+DataPropertyDomain(www:hasGender www:User)
+DataPropertyRange(www:hasGender xsd:string)
+
+# Data Property: www:hasGlucoseLevel (www:hasGlucoseLevel)
+
+AnnotationAssertion(rdfs:comment www:hasGlucoseLevel "The user's glucose level.")
+SubDataPropertyOf(www:hasGlucoseLevel owl:topDataProperty)
+DataPropertyDomain(www:hasGlucoseLevel www:User)
+DataPropertyRange(www:hasGlucoseLevel xsd:float)
+
+# Data Property: www:hasManufacturer (www:hasManufacturer)
+
+AnnotationAssertion(rdfs:comment www:hasManufacturer "The company that manufactured a device.")
+SubDataPropertyOf(www:hasManufacturer owl:topDataProperty)
+
+# Data Property: www:hasProvider (www:hasProvider)
+
+SubDataPropertyOf(www:hasProvider owl:topDataProperty)
+
+# Data Property: www:hasSerialNumber (www:hasSerialNumber)
+
+AnnotationAssertion(rdfs:comment www:hasSerialNumber "Unique identifier of the device.")
+SubDataPropertyOf(www:hasSerialNumber owl:topDataProperty)
+DataPropertyDomain(www:hasSerialNumber www:Device)
+DataPropertyRange(www:hasSerialNumber xsd:string)
+
+# Data Property: www:hasStepCount (www:hasStepCount)
+
+AnnotationAssertion(rdfs:comment www:hasStepCount "Number of steps a user takes.")
+SubDataPropertyOf(www:hasStepCount owl:topDataProperty)
+DataPropertyDomain(www:hasStepCount www:Activity)
+DataPropertyRange(www:hasStepCount xsd:integer)
+
+# Data Property: www:hasTemperature (www:hasTemperature)
+
+AnnotationAssertion(rdfs:comment www:hasTemperature "Recorded body temperature.")
+SubDataPropertyOf(www:hasTemperature owl:topDataProperty)
+DataPropertyDomain(www:hasTemperature www:User)
+DataPropertyRange(www:hasTemperature xsd:float)
+
+# Data Property: www:hasUsage (www:hasUsage)
+
+AnnotationAssertion(rdfs:comment www:hasUsage "What a device is used for.")
+SubDataPropertyOf(www:hasUsage owl:topDataProperty)
+DataPropertyDomain(www:hasUsage www:Device)
+DataPropertyRange(www:hasUsage xsd:string)
+
+# Data Property: www:hasUserAge (www:hasUserAge)
+
+AnnotationAssertion(rdfs:comment www:hasUserAge "The age of the user.")
+SubDataPropertyOf(www:hasUserAge owl:topDataProperty)
+DataPropertyDomain(www:hasUserAge www:User)
+DataPropertyRange(www:hasUserAge xsd:integer)
+
+# Data Property: www:hasUserName (www:hasUserName)
+
+AnnotationAssertion(rdfs:comment www:hasUserName "Name of the user.")
+SubDataPropertyOf(www:hasUserName owl:topDataProperty)
+DataPropertyDomain(www:hasUserName www:User)
+DataPropertyRange(www:hasUserName xsd:string)
+
+# Data Property: www:hasWiFi (www:hasWiFi)
+
+AnnotationAssertion(rdfs:comment www:hasWiFi "Indicated Wi-Fi compatibility.")
+SubDataPropertyOf(www:hasWiFi owl:topDataProperty)
+DataPropertyDomain(www:hasWiFi www:Device)
+DataPropertyRange(www:hasWiFi xsd:boolean)
+
+# Data Property: www:recordsHeartRate (www:recordsHeartRate)
+
+AnnotationAssertion(rdfs:comment www:recordsHeartRate "Heart rate value")
+SubDataPropertyOf(www:recordsHeartRate owl:topDataProperty)
+DataPropertyDomain(www:recordsHeartRate www:User)
+DataPropertyRange(www:recordsHeartRate xsd:integer)
+
+# Data Property: www:recordsSpO2 (www:recordsSpO2)
+
+AnnotationAssertion(rdfs:comment www:recordsSpO2 "Blood oxygen saturation level.")
+SubDataPropertyOf(www:recordsSpO2 owl:topDataProperty)
+DataPropertyDomain(www:recordsSpO2 www:User)
+DataPropertyRange(www:recordsSpO2 xsd:float)
+
+
+
+############################
+#   Classes
+############################
+
+# Class: www:Accelerometer (www:Accelerometer)
+
+SubClassOf(www:Accelerometer www:Sensor)
+
+# Class: www:Activity (www:Activity)
+
+AnnotationAssertion(rdfs:comment www:Activity "A type of physical action detected by a device sensor (e.g., walking, running, sleeping).")
+
+# Class: www:Adult (www:Adult)
+
+SubClassOf(www:Adult www:User)
+
+# Class: www:Alert (www:Alert)
+
+AnnotationAssertion(rdfs:comment www:Alert "A system notification or warning generated when health metrics exceed or fall below defined thresholds.")
+
+# Class: www:Apple (www:Apple)
+
+SubClassOf(www:Apple www:Manufacturer)
+
+# Class: www:AppleHealth (www:AppleHealth)
+
+SubClassOf(www:AppleHealth www:Application)
+
+# Class: www:Application (www:Application)
+
+AnnotationAssertion(rdfs:comment www:Application "Software installed on a smartphone that syncs with a device to display or analyze data.")
+EquivalentClasses(www:Application ObjectIntersectionOf(www:Application ObjectSomeValuesFrom(www:tracks www:Activity)))
+
+# Class: www:Arm (www:Arm)
+
+SubClassOf(www:Arm www:BodyPart)
+
+# Class: www:Arrhythmia (www:Arrhythmia)
+
+SubClassOf(www:Arrhythmia www:HealthCondition)
+
+# Class: www:Athlete (www:Athlete)
+
+SubClassOf(www:Athlete www:User)
+
+# Class: www:Authentication (www:Authentication)
+
+SubClassOf(www:Authentication www:Security)
+
+# Class: www:BatchTransmission (www:BatchTransmission)
+
+SubClassOf(www:BatchTransmission www:TransmissionMethod)
+
+# Class: www:Battery (www:Battery)
+
+AnnotationAssertion(rdfs:comment www:Battery "The power source that enables the operation of the device.")
+
+# Class: www:BatteryCheck (www:BatteryCheck)
+
+SubClassOf(www:BatteryCheck www:Maintenance)
+
+# Class: www:BioSensor (www:BioSensor)
+
+SubClassOf(www:BioSensor www:Sensor)
+
+# Class: www:BloodGlucose (www:BloodGlucose)
+
+SubClassOf(www:BloodGlucose www:Data)
+
+# Class: www:BloodOxygenLevel (www:BloodOxygenLevel)
+
+SubClassOf(www:BloodOxygenLevel www:Data)
+
+# Class: www:BloodPressure (www:BloodPressure)
+
+SubClassOf(www:BloodPressure www:Data)
+
+# Class: www:Bluetooth (www:Bluetooth)
+
+SubClassOf(www:Bluetooth www:Connectivity)
+
+# Class: www:BodyPart (www:BodyPart)
+
+AnnotationAssertion(rdfs:comment www:BodyPart "The area of the body where the device is worn or placed.")
+
+# Class: www:BodyTemperature (www:BodyTemperature)
+
+SubClassOf(www:BodyTemperature www:Data)
+
+# Class: www:CarbonFiber (www:CarbonFiber)
+
+SubClassOf(www:CarbonFiber www:Material)
+
+# Class: www:CardiacArrest (www:CardiacArrest)
+
+SubClassOf(www:CardiacArrest www:HealthCondition)
+
+# Class: www:Cardiologist (www:Cardiologist)
+
+SubClassOf(www:Cardiologist www:HealthcareProvider)
+
+# Class: www:CategoricalData (www:CategoricalData)
+
+SubClassOf(www:CategoricalData www:DataFormat)
+
+# Class: www:Cellular (www:Cellular)
+
+SubClassOf(www:Cellular www:Connectivity)
+
+# Class: www:ChronicDiseaseManagement (www:ChronicDiseaseManagement)
+
+SubClassOf(www:ChronicDiseaseManagement www:Usage)
+
+# Class: www:CognitiveFunction (www:CognitiveFunction)
+
+SubClassOf(www:CognitiveFunction www:Data)
+
+# Class: www:Connectivity (www:Connectivity)
+
+AnnotationAssertion(rdfs:comment www:Connectivity "The method by which the device communicates with other systems or applications.")
+
+# Class: www:Cycling (www:Cycling)
+
+SubClassOf(www:Cycling www:Activity)
+
+# Class: www:Data (www:Data)
+
+AnnotationAssertion(rdfs:comment www:Data "A measurable health parameter (e.g., heart rate, step count) captured by sensors on the devices.")
+EquivalentClasses(www:Data ObjectIntersectionOf(www:Data ObjectSomeValuesFrom(www:generates www:Alert)))
+EquivalentClasses(www:Data ObjectIntersectionOf(www:Data ObjectSomeValuesFrom(www:interpretedBy www:HealthcareProvider)))
+
+# Class: www:DataEncryption (www:DataEncryption)
+
+SubClassOf(www:DataEncryption www:Security)
+
+# Class: www:DataFormat (www:DataFormat)
+
+AnnotationAssertion(rdfs:comment www:DataFormat "The structure or encoding format used to represent and transmit the collected data.")
+
+# Class: www:Device (www:Device)
+
+AnnotationAssertion(rdfs:comment www:Device "A wearable device designed to monitor, collect, and transmit health-related data from the user.")
+EquivalentClasses(www:Device ObjectIntersectionOf(www:Device ObjectSomeValuesFrom(www:configuredBy www:Manufacturer)))
+EquivalentClasses(www:Device ObjectIntersectionOf(www:Device ObjectSomeValuesFrom(www:hasSensor www:Sensor)))
+EquivalentClasses(www:Device ObjectIntersectionOf(www:Device ObjectSomeValuesFrom(www:poweredBy www:Battery)))
+EquivalentClasses(www:Device ObjectIntersectionOf(www:Device ObjectSomeValuesFrom(www:requiresFeature www:Feature)))
+EquivalentClasses(www:Device ObjectIntersectionOf(www:Device ObjectSomeValuesFrom(www:transmits www:Data)))
+EquivalentClasses(www:Device ObjectIntersectionOf(www:Device DataHasValue(www:hasBluetooth "true"^^xsd:boolean)))
+
+# Class: www:DeviceReset (www:DeviceReset)
+
+SubClassOf(www:DeviceReset www:Maintenance)
+
+# Class: www:Dexcom (www:Dexcom)
+
+SubClassOf(www:Dexcom www:Manufacturer)
+
+# Class: www:Diabetes (www:Diabetes)
+
+SubClassOf(www:Diabetes www:HealthCondition)
+
+# Class: www:Elderly (www:Elderly)
+
+SubClassOf(www:Elderly www:User)
+
+# Class: www:Endocrinologist (www:Endocrinologist)
+
+SubClassOf(www:Endocrinologist www:HealthcareProvider)
+
+# Class: www:EpilepticSeizure (www:EpilepticSeizure)
+
+SubClassOf(www:EpilepticSeizure www:HealthCondition)
+
+# Class: www:Feature (www:Feature)
+
+AnnotationAssertion(rdfs:comment www:Feature "A specific capability or functionality offered by a device.")
+
+# Class: www:Finger (www:Finger)
+
+SubClassOf(www:Finger www:BodyPart)
+
+# Class: www:Fitbit (www:Fitbit)
+
+SubClassOf(www:Fitbit www:Manufacturer)
+
+# Class: www:FitbitApp (www:FitbitApp)
+
+SubClassOf(www:FitbitApp www:Application)
+
+# Class: www:FitnessTracker (www:FitnessTracker)
+
+SubClassOf(www:FitnessTracker www:Device)
+
+# Class: www:FitnessTracking (www:FitnessTracking)
+
+SubClassOf(www:FitnessTracking www:Usage)
+
+# Class: www:GPS (www:GPS)
+
+SubClassOf(www:GPS www:Feature)
+
+# Class: www:GarminConnect (www:GarminConnect)
+
+SubClassOf(www:GarminConnect www:Application)
+
+# Class: www:GlucoseMonitor (www:GlucoseMonitor)
+
+SubClassOf(www:GlucoseMonitor www:Device)
+
+# Class: www:Gyroscope (www:Gyroscope)
+
+SubClassOf(www:Gyroscope www:Sensor)
+
+# Class: www:Haptic (www:Haptic)
+
+SubClassOf(www:Haptic www:Alert)
+
+# Class: www:HealthCondition (www:HealthCondition)
+
+AnnotationAssertion(rdfs:comment www:HealthCondition "A specific medical or health-related state that a wearable device is intended to monitor or manage.")
+
+# Class: www:HealthcareProvider (www:HealthcareProvider)
+
+AnnotationAssertion(rdfs:comment www:HealthcareProvider "A professional that receives or interprets data generated by a device.")
+
+# Class: www:HeartRate (www:HeartRate)
+
+SubClassOf(www:HeartRate www:Data)
+
+# Class: www:HomeMonitoring (www:HomeMonitoring)
+
+SubClassOf(www:HomeMonitoring www:Usage)
+
+# Class: www:Hypertension (www:Hypertension)
+
+SubClassOf(www:Hypertension www:HealthCondition)
+
+# Class: www:LithiumIon (www:LithiumIon)
+
+SubClassOf(www:LithiumIon www:Battery)
+
+# Class: www:LongLasting (www:LongLasting)
+
+SubClassOf(www:LongLasting www:Battery)
+
+# Class: www:Maintenance (www:Maintenance)
+
+AnnotationAssertion(rdfs:comment www:Maintenance "The scheduled or unscheduled procedures performed to ensure the optimal functionality, safety, and longevity of a device.")
+
+# Class: www:Manual (www:Manual)
+
+SubClassOf(www:Manual www:TransmissionMethod)
+
+# Class: www:Manufacturer (www:Manufacturer)
+
+AnnotationAssertion(rdfs:comment www:Manufacturer "The company that designs and produces the devices.")
+
+# Class: www:Material (www:Material)
+
+AnnotationAssertion(rdfs:comment www:Material "The substance(s) used in the physical construction of the device.")
+
+# Class: www:MovementPattern (www:MovementPattern)
+
+SubClassOf(www:MovementPattern www:Data)
+
+# Class: www:MuscleElectricityAcivity (www:MuscleElectricityAcivity)
+
+SubClassOf(www:MuscleElectricityAcivity www:Data)
+
+# Class: www:NFC (www:NFC)
+
+SubClassOf(www:NFC www:Connectivity)
+
+# Class: www:NonRechargeable (www:NonRechargeable)
+
+SubClassOf(www:NonRechargeable www:Battery)
+
+# Class: www:NumericData (www:NumericData)
+
+SubClassOf(www:NumericData www:DataFormat)
+
+# Class: www:NursePractitioner (www:NursePractitioner)
+
+SubClassOf(www:NursePractitioner www:HealthcareProvider)
+
+# Class: www:Obesity (www:Obesity)
+
+SubClassOf(www:Obesity www:HealthCondition)
+
+# Class: www:Oura (www:Oura)
+
+SubClassOf(www:Oura www:Manufacturer)
+
+# Class: www:OxygenSaturation (www:OxygenSaturation)
+
+SubClassOf(www:OxygenSaturation www:Data)
+
+# Class: www:Pediatric (www:Pediatric)
+
+SubClassOf(www:Pediatric www:User)
+
+# Class: www:PressureSensor (www:PressureSensor)
+
+SubClassOf(www:PressureSensor www:Sensor)
+
+# Class: www:PrimaryCareProvider (www:PrimaryCareProvider)
+
+SubClassOf(www:PrimaryCareProvider www:HealthcareProvider)
+
+# Class: www:QuickCharge (www:QuickCharge)
+
+SubClassOf(www:QuickCharge www:Battery)
+
+# Class: www:RealTime (www:RealTime)
+
+SubClassOf(www:RealTime www:TransmissionMethod)
+
+# Class: www:Rechargeable (www:Rechargeable)
+
+SubClassOf(www:Rechargeable www:Battery)
+
+# Class: www:RemoteMonitoring (www:RemoteMonitoring)
+
+SubClassOf(www:RemoteMonitoring www:Usage)
+
+# Class: www:RespiratoryRate (www:RespiratoryRate)
+
+SubClassOf(www:RespiratoryRate www:Data)
+
+# Class: www:Running (www:Running)
+
+SubClassOf(www:Running www:Activity)
+
+# Class: www:Samsung (www:Samsung)
+
+SubClassOf(www:Samsung www:Manufacturer)
+
+# Class: www:SamsungHealth (www:SamsungHealth)
+
+SubClassOf(www:SamsungHealth www:Application)
+
+# Class: www:Security (www:Security)
+
+AnnotationAssertion(rdfs:comment www:Security "The technical safeguards applied to ensure secure data communication and protection.")
+
+# Class: www:Sedentary (www:Sedentary)
+
+SubClassOf(www:Sedentary www:Activity)
+
+# Class: www:Sensor (www:Sensor)
+
+AnnotationAssertion(rdfs:comment www:Sensor "A hardware component embedded in a device that detects specific physiological or environmental signals.")
+EquivalentClasses(www:Sensor ObjectIntersectionOf(www:Sensor ObjectSomeValuesFrom(www:attachedTo www:BodyPart)))
+EquivalentClasses(www:Sensor ObjectIntersectionOf(www:Sensor ObjectSomeValuesFrom(www:detects www:Activity)))
+
+# Class: www:Silicone (www:Silicone)
+
+SubClassOf(www:Silicone www:Material)
+
+# Class: www:SleepApnea (www:SleepApnea)
+
+SubClassOf(www:SleepApnea www:HealthCondition)
+
+# Class: www:SleepQuality (www:SleepQuality)
+
+SubClassOf(www:SleepQuality www:Data)
+
+# Class: www:Sleeping (www:Sleeping)
+
+SubClassOf(www:Sleeping www:Activity)
+
+# Class: www:SmartRing (www:SmartRing)
+
+SubClassOf(www:SmartRing www:Device)
+
+# Class: www:Smartwatch (www:Smartwatch)
+
+SubClassOf(www:Smartwatch www:Device)
+
+# Class: www:SoftwareUpdate (www:SoftwareUpdate)
+
+SubClassOf(www:SoftwareUpdate www:Maintenance)
+
+# Class: www:Sound (www:Sound)
+
+SubClassOf(www:Sound www:Alert)
+
+# Class: www:StainlessSteel (www:StainlessSteel)
+
+SubClassOf(www:StainlessSteel www:Material)
+
+# Class: www:StressLevel (www:StressLevel)
+
+SubClassOf(www:StressLevel www:Data)
+
+# Class: www:Swimming (www:Swimming)
+
+SubClassOf(www:Swimming www:Activity)
+
+# Class: www:TemperatureSensor (www:TemperatureSensor)
+
+SubClassOf(www:TemperatureSensor www:Sensor)
+
+# Class: www:TimeSeriesData (www:TimeSeriesData)
+
+SubClassOf(www:TimeSeriesData www:DataFormat)
+
+# Class: www:Touchscreen (www:Touchscreen)
+
+SubClassOf(www:Touchscreen www:Feature)
+
+# Class: www:TransmissionMethod (www:TransmissionMethod)
+
+AnnotationAssertion(rdfs:comment www:TransmissionMethod "The method or technology used by a device to transmit collected health data.")
+
+# Class: www:Usage (www:Usage)
+
+AnnotationAssertion(rdfs:comment www:Usage "The manner or context in which a device is used by the user, including frequency, duration, and purpose.")
+
+# Class: www:User (www:User)
+
+AnnotationAssertion(rdfs:comment www:User "The individual who wears and uses the health device.")
+EquivalentClasses(www:User ObjectIntersectionOf(www:User ObjectSomeValuesFrom(www:monitors www:Data)))
+
+# Class: www:Vibration (www:Vibration)
+
+SubClassOf(www:Vibration www:Alert)
+
+# Class: www:Visual (www:Visual)
+
+SubClassOf(www:Visual www:Alert)
+
+# Class: www:VoiceAssistant (www:VoiceAssistant)
+
+SubClassOf(www:VoiceAssistant www:Feature)
+
+# Class: www:Walking (www:Walking)
+
+SubClassOf(www:Walking www:Activity)
+
+# Class: www:WaterResistant (www:WaterResistant)
+
+SubClassOf(www:WaterResistant www:Feature)
+
+# Class: www:WiFi (www:WiFi)
+
+SubClassOf(www:WiFi www:Connectivity)
+
+# Class: www:Wrist (www:Wrist)
+
+SubClassOf(www:Wrist www:BodyPart)
+
+
+############################
+#   Named Individuals
+############################
+
+# Individual: www:Alert1 (www:Alert1)
+
+ClassAssertion(www:Alert www:Alert1)
+DataPropertyAssertion(www:hasAlert www:Alert1 "Haptic")
+
+# Individual: www:Alert2 (www:Alert2)
+
+ClassAssertion(www:Alert www:Alert2)
+DataPropertyAssertion(www:hasAlert www:Alert2 "Vibration")
+
+# Individual: www:Alert3 (www:Alert3)
+
+ClassAssertion(www:Alert www:Alert3)
+DataPropertyAssertion(www:hasAlert www:Alert3 "Sound")
+
+# Individual: www:Alert4 (www:Alert4)
+
+ClassAssertion(www:Alert www:Alert4)
+DataPropertyAssertion(www:hasAlert www:Alert4 "Visual")
+
+# Individual: www:App1 (www:App1)
+
+ClassAssertion(www:AppleHealth www:App1)
+ClassAssertion(www:Application www:App1)
+DataPropertyAssertion(www:hasApp www:App1 "Apple Health")
+
+# Individual: www:App2 (www:App2)
+
+ClassAssertion(www:Application www:App2)
+ClassAssertion(www:FitbitApp www:App2)
+DataPropertyAssertion(www:hasApp www:App2 "Fitbit App")
+
+# Individual: www:App3 (www:App3)
+
+ClassAssertion(www:Application www:App3)
+ClassAssertion(www:SamsungHealth www:App3)
+DataPropertyAssertion(www:hasApp www:App3 "Samsung Health")
+
+# Individual: www:App4 (www:App4)
+
+ClassAssertion(www:Application www:App4)
+ClassAssertion(www:GarminConnect www:App4)
+DataPropertyAssertion(www:hasApp www:App4 "Garmin Connect")
+
+# Individual: www:Battery1 (www:Battery1)
+
+DataPropertyAssertion(www:hasBattery www:Battery1 "")
+
+# Individual: www:Battery2 (www:Battery2)
+
+DataPropertyAssertion(www:hasBattery www:Battery2 "")
+
+# Individual: www:Battery3 (www:Battery3)
+
+DataPropertyAssertion(www:hasBattery www:Battery3 "")
+
+# Individual: www:Body1 (www:Body1)
+
+ClassAssertion(www:BodyPart www:Body1)
+DataPropertyAssertion(www:hasBodyPartName www:Body1 "Finger")
+
+# Individual: www:Body2 (www:Body2)
+
+ClassAssertion(www:BodyPart www:Body2)
+DataPropertyAssertion(www:hasBodyPartName www:Body2 "Wrist")
+
+# Individual: www:Body3 (www:Body3)
+
+ClassAssertion(www:BodyPart www:Body3)
+DataPropertyAssertion(www:hasBodyPartName www:Body3 "Arm")
+
+# Individual: www:Condition1 (www:Condition1)
+
+DataPropertyAssertion(www:hasAlert www:Condition1 "")
+
+# Individual: www:Condition2 (www:Condition2)
+
+DataPropertyAssertion(www:hasAlert www:Condition2 "")
+
+# Individual: www:Condition3 (www:Condition3)
+
+DataPropertyAssertion(www:hasAlert www:Condition3 "")
+
+# Individual: www:Condition4 (www:Condition4)
+
+DataPropertyAssertion(www:hasAlert www:Condition4 "")
+
+# Individual: www:Condition5 (www:Condition5)
+
+DataPropertyAssertion(www:hasAlert www:Condition5 "")
+
+# Individual: www:Device1 (www:Device1)
+
+ClassAssertion(www:Device www:Device1)
+ClassAssertion(www:Smartwatch www:Device1)
+ObjectPropertyAssertion(www:generates www:Device1 www:Alert1)
+ObjectPropertyAssertion(www:generates www:Device1 www:Alert3)
+ObjectPropertyAssertion(www:isManufacturedBy www:Device1 www:Manufacturer1)
+ObjectPropertyAssertion(www:monitors www:Device1 www:Metric4)
+ObjectPropertyAssertion(www:requiresFeature www:Device1 www:Feature2)
+ObjectPropertyAssertion(www:requiresFeature www:Device1 www:Feature4)
+ObjectPropertyAssertion(www:usedFor www:Device1 www:Usage2)
+ObjectPropertyAssertion(www:wornOn www:Device1 www:Body2)
+DataPropertyAssertion(www:hasDeviceName www:Device1 "AppleWtach")
+
+# Individual: www:Device2 (www:Device2)
+
+ClassAssertion(www:Device www:Device2)
+ClassAssertion(www:SmartRing www:Device2)
+ObjectPropertyAssertion(www:generates www:Device2 www:Alert2)
+ObjectPropertyAssertion(www:isManufacturedBy www:Device2 www:Manufacturer4)
+ObjectPropertyAssertion(www:monitors www:Device2 www:Metric2)
+ObjectPropertyAssertion(www:wornOn www:Device2 www:Body1)
+DataPropertyAssertion(www:hasDeviceName www:Device2 "OuraRing")
+
+# Individual: www:Device3 (www:Device3)
+
+ClassAssertion(www:Device www:Device3)
+ClassAssertion(www:GlucoseMonitor www:Device3)
+ObjectPropertyAssertion(www:generates www:Device3 www:Alert4)
+ObjectPropertyAssertion(www:hasSensor www:Device3 www:Sensor4)
+ObjectPropertyAssertion(www:isManufacturedBy www:Device3 www:Manufacturer3)
+ObjectPropertyAssertion(www:requiresFeature www:Device3 www:Feature3)
+ObjectPropertyAssertion(www:usedFor www:Device3 www:Usage3)
+ObjectPropertyAssertion(www:wornOn www:Device3 www:Body3)
+DataPropertyAssertion(www:hasDeviceName www:Device3 "Dexcom")
+
+# Individual: www:Device4 (www:Device4)
+
+ClassAssertion(www:Device www:Device4)
+ClassAssertion(www:Smartwatch www:Device4)
+ObjectPropertyAssertion(www:isManufacturedBy www:Device4 www:Manufacturer2)
+ObjectPropertyAssertion(www:monitors www:Device4 www:Metric3)
+ObjectPropertyAssertion(www:usedFor www:Device4 www:Usage2)
+ObjectPropertyAssertion(www:wornOn www:Device4 www:Body2)
+DataPropertyAssertion(www:hasDeviceName www:Device4 "Samsung Galaxy Watch 7")
+
+# Individual: www:Device5 (www:Device5)
+
+ClassAssertion(www:Device www:Device5)
+ClassAssertion(www:FitnessTracker www:Device5)
+ObjectPropertyAssertion(www:generates www:Device5 www:Alert3)
+ObjectPropertyAssertion(www:hasSensor www:Device5 www:Sensor1)
+ObjectPropertyAssertion(www:isManufacturedBy www:Device5 www:Manufacturer5)
+ObjectPropertyAssertion(www:usedFor www:Device5 www:Usage2)
+DataPropertyAssertion(www:hasDeviceName www:Device5 "Fitbit Charge 6")
+
+# Individual: www:Feature1 (www:Feature1)
+
+DataPropertyAssertion(www:hasFeatureName www:Feature1 "GPS")
+
+# Individual: www:Feature2 (www:Feature2)
+
+DataPropertyAssertion(www:hasFeatureName www:Feature2 "Touch screen")
+
+# Individual: www:Feature3 (www:Feature3)
+
+DataPropertyAssertion(www:hasFeatureName www:Feature3 "Voice assistant")
+
+# Individual: www:Feature4 (www:Feature4)
+
+DataPropertyAssertion(www:hasFeatureName www:Feature4 "Water resistant")
+
+# Individual: www:Manufacturer1 (www:Manufacturer1)
+
+ClassAssertion(www:Manufacturer www:Manufacturer1)
+DataPropertyAssertion(www:hasManufacturer www:Manufacturer1 "Apple")
+
+# Individual: www:Manufacturer2 (www:Manufacturer2)
+
+ClassAssertion(www:Manufacturer www:Manufacturer2)
+DataPropertyAssertion(www:hasManufacturer www:Manufacturer2 "Samsung")
+
+# Individual: www:Manufacturer3 (www:Manufacturer3)
+
+ClassAssertion(www:Manufacturer www:Manufacturer3)
+DataPropertyAssertion(www:hasManufacturer www:Manufacturer3 "Dexcom")
+
+# Individual: www:Manufacturer4 (www:Manufacturer4)
+
+ClassAssertion(www:Manufacturer www:Manufacturer4)
+DataPropertyAssertion(www:hasManufacturer www:Manufacturer4 "Oura")
+
+# Individual: www:Manufacturer5 (www:Manufacturer5)
+
+ClassAssertion(www:Manufacturer www:Manufacturer5)
+DataPropertyAssertion(www:hasManufacturer www:Manufacturer5 "Fitbit")
+
+# Individual: www:Metric1 (www:Metric1)
+
+ClassAssertion(www:Data www:Metric1)
+DataPropertyAssertion(www:hasData www:Metric1 "Blood Glucose")
+
+# Individual: www:Metric2 (www:Metric2)
+
+ClassAssertion(www:Data www:Metric2)
+DataPropertyAssertion(www:hasData www:Metric2 "Sleep quality")
+
+# Individual: www:Metric3 (www:Metric3)
+
+ClassAssertion(www:Data www:Metric3)
+DataPropertyAssertion(www:hasData www:Metric3 "Heart rate")
+
+# Individual: www:Metric4 (www:Metric4)
+
+ClassAssertion(www:Data www:Metric4)
+DataPropertyAssertion(www:hasData www:Metric4 "Movement Pattern")
+
+# Individual: www:Metric5 (www:Metric5)
+
+ClassAssertion(www:Data www:Metric5)
+DataPropertyAssertion(www:hasData www:Metric5 "Oxygen saturation")
+
+# Individual: www:Sensor1 (www:Sensor1)
+
+ClassAssertion(www:Sensor www:Sensor1)
+
+# Individual: www:Sensor2 (www:Sensor2)
+
+ClassAssertion(www:Sensor www:Sensor2)
+
+# Individual: www:Sensor3 (www:Sensor3)
+
+ClassAssertion(www:Sensor www:Sensor3)
+
+# Individual: www:Sensor4 (www:Sensor4)
+
+ClassAssertion(www:Sensor www:Sensor4)
+
+# Individual: www:Usage1 (www:Usage1)
+
+DataPropertyAssertion(www:hasUsage www:Usage1 "Home monitoring")
+
+# Individual: www:Usage2 (www:Usage2)
+
+DataPropertyAssertion(www:hasUsage www:Usage2 "Fitness tracking")
+
+# Individual: www:Usage3 (www:Usage3)
+
+DataPropertyAssertion(www:hasUsage www:Usage3 "Chronic disease management")
+
+# Individual: www:User1 (www:User1)
+
+ClassAssertion(www:Adult www:User1)
+ClassAssertion(www:User www:User1)
+ObjectPropertyAssertion(www:uses www:User1 www:Device1)
+
+# Individual: www:User2 (www:User2)
+
+ClassAssertion(www:Adult www:User2)
+ClassAssertion(www:User www:User2)
+ObjectPropertyAssertion(www:uses www:User2 www:Device2)
+
+# Individual: www:User3 (www:User3)
+
+ClassAssertion(www:Elderly www:User3)
+ClassAssertion(www:User www:User3)
+ObjectPropertyAssertion(www:uses www:User3 www:Device3)
+
+# Individual: www:User4 (www:User4)
+
+ClassAssertion(www:Adult www:User4)
+ClassAssertion(www:User www:User4)
+ObjectPropertyAssertion(www:uses www:User4 www:Device4)
+
+# Individual: www:User5 (www:User5)
+
+ClassAssertion(www:Adult www:User5)
+ClassAssertion(www:User www:User5)
+ObjectPropertyAssertion(www:uses www:User5 www:Device5)
+
+
+)
