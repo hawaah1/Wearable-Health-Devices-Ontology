@@ -109,8 +109,8 @@ and analyze ontology components.
 
 ## Ontology Files
 
-- [RDF/XML Ontology](ontology/Wearable-Health-Devices.rdf)
-- [OWL Functional Syntax](ontology/Wearable-Health-Devices.ofn)
+- [RDF/XML Ontology](Ontology/Wearable-Health-Devices.rdf)
+- [OWL Functional Syntax](Ontology/Wearable-Health-Devices.ofn)
 
 The ontology files can be opened using Protégé
 for further exploration and semantic analysis.
