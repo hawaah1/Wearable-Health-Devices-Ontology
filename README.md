@@ -81,7 +81,7 @@ the ontology's hierarchical structure and instances.
 
 - [Direct subclasses](Visualizations/DL-Direct-Subclasses.png)
 - [Subclasses](Visualizations/DL-Subclasses.png)
-- [Individual instances](Visualizations/DL-Instances.png)
+- [Individual instances](Visualizations/DL-nstances.png)
 
 ## Python-Based Ontology Analysis
 
