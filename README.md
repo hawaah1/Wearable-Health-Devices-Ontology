@@ -54,12 +54,11 @@ The ontology represents concepts related to:
 
 ## Ontology Statistics
 
-| Component | Result |
-|---|---:|
-| Named subclasses displayed in DL query | 109 |
-| Individual instances | 50 |
-| Object properties | 24 |
-| Python analytical queries | 10 |
+![Subclasses](https://img.shields.io/badge/Subclasses-109-967455?style=for-the-badge)
+![Instances](https://img.shields.io/badge/Instances-50-A67B5B?style=for-the-badge)
+![Object Properties](https://img.shields.io/badge/Object_Properties-24-8B7355?style=for-the-badge)
+![Queries](https://img.shields.io/badge/Queries-10-795548?style=for-the-badge)
+
 
 ## Semantic Relationships
 
