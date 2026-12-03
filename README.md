@@ -79,9 +79,9 @@ The ontology represents concepts related to:
 Description Logic queries were used to explore
 the ontology's hierarchical structure and instances.
 
-- [Direct subclasses](Visualizations/Dl-Direct-Subclasses.png)
-- [Subclasses](Visualizations/Dl-Subclasses.png)
-- [Individual instances](Visualizations/Dl-Instances.png)
+- [Direct subclasses](Visualizations/DL-Direct-Subclasses.png)
+- [Subclasses](Visualizations/DL-Subclasses.png)
+- [Individual instances](Visualizations/DL-Instances.png)
 
 ## Python-Based Ontology Analysis
 
@@ -90,13 +90,13 @@ and analyze ontology components.
 
 | Query | Analysis | Results |
 |---|---|---|
-| 1–2 | Subclass counts and individual instances | [View](query-results/query-01-02.png) |
-| 3 | Equivalent class extraction | [View](query-results/query-03.png) |
-| 4 | Instance distribution | [View](query-results/query-04.png) |
-| 5 | Object property extraction | [View](query-results/query-05.png) |
-| 6–7 | Domain and range analysis | [View](query-results/query-06-07.png) |
-| 8–9 | Empty subclasses and data assertion exploration | [View](query-results/query-08-09.png) |
-| 10 | Equivalent class component analysis | [View](query-results/query-10.png) |
+| 1–2 | Subclass counts and individual instances | [View](Query-Results/Query-01-02.png) |
+| 3 | Equivalent class extraction | [View](Query-Results/Query-03.png) |
+| 4 | Instance distribution | [View](Query-Results/Query-04.png) |
+| 5 | Object property extraction | [View](Query-Results/Query-05.png) |
+| 6–7 | Domain and range analysis | [View](Query-Results/Query-06-07.png) |
+| 8–9 | Empty subclasses and data assertion exploration | [View](Query-Results/Query-08-09.png) |
+| 10 | Equivalent class component analysis | [View](Query-Results/Query-10.png) |
 
 ## Key Findings
 
@@ -109,8 +109,8 @@ and analyze ontology components.
 
 ## Ontology Files
 
-- [RDF/XML Ontology](ontology/wearable-health-devices.rdf)
-- [OWL Functional Syntax](ontology/wearable-health-devices.ofn)
+- [RDF/XML Ontology](ontology/Wearable-Health-Devices.rdf)
+- [OWL Functional Syntax](ontology/Wearable-Health-Devices.ofn)
 
 The ontology files can be opened using Protégé
 for further exploration and semantic analysis.
