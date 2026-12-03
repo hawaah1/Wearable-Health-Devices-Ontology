@@ -40,7 +40,7 @@ instances, object properties, and semantic relationships.
 
 ## Ontology Architecture
 
-![Ontology Architecture](visualizations/ontograph.png)
+![Ontology Architecture](Visualizations/Ontograph.png)
 
 The ontology represents concepts related to:
 
@@ -79,9 +79,9 @@ The ontology represents concepts related to:
 Description Logic queries were used to explore
 the ontology's hierarchical structure and instances.
 
-- [Direct subclasses](visualizations/dl-direct-subclasses.png)
-- [Subclasses](visualizations/dl-subclasses.png)
-- [Individual instances](visualizations/dl-instances.png)
+- [Direct subclasses](Visualizations/Dl-Direct-Subclasses.png)
+- [Subclasses](Visualizations/Dl-Subclasses.png)
+- [Individual instances](Visualizations/Dl-Instances.png)
 
 ## Python-Based Ontology Analysis
 
